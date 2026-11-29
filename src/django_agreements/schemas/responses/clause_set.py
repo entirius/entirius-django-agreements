@@ -11,7 +11,7 @@ from pydantic import BaseModel, Field
 
 class ClauseSetResponse(BaseModel):
     id: int = Field(description="Primary key", examples=[1])
-    channel_idx: str = Field(description="Channel identifier", examples=["default-europe"])
+    channel_idx: str = Field(description="Channel identifier", examples=["example-store"])
     legal_basis: str = Field(description="GDPR legal basis", examples=["legitimate_interest"])
     language: str = Field(description="Language (ISO 639-1)", examples=["pl"])
     version: int = Field(description="Version within (channel, basis, language)", examples=[1])
