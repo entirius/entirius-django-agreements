@@ -20,7 +20,7 @@ class ConsentRecordResponse(BaseModel):
     granted: bool = Field(description="Consent granted or withdrawn", examples=[True])
     source: str = Field(description="Consent source", examples=["checkout"])
     ip_address: str | None = Field(None, description="Client IP address", examples=["192.168.1.1"])
-    channel_idx: str = Field(description="Channel where consent was given", examples=["default-europe"])
+    channel_idx: str = Field(description="Channel where consent was given", examples=["example-store"])
     created_at: datetime = Field(description="Record timestamp", examples=["2024-06-01T12:00:00Z"])
 
 
@@ -105,7 +105,7 @@ class MarketingSubscriberResponse(BaseModel):
         description="Consent channel of the agreement (email, sms, push, web, general)", examples=["email"]
     )
     granted_at: datetime = Field(description="When consent was granted", examples=["2024-06-01T12:00:00Z"])
-    channel_idx: str = Field(description="Channel identifier", examples=["default-europe"])
+    channel_idx: str = Field(description="Channel identifier", examples=["example-store"])
 
 
 class MarketingSubscriberListResponse(BaseModel):
