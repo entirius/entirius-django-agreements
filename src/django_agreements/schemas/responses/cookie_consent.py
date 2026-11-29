@@ -96,7 +96,7 @@ class CookieConsentResponse(BaseModel):
     consent_id: UUID = Field(
         description="Visitor's consent id (from the consent cookie)", examples=[_CONSENT_ID_EXAMPLE]
     )
-    channel_idx: str = Field(description="Channel the decision was made on", examples=["default-europe"])
+    channel_idx: str = Field(description="Channel the decision was made on", examples=["example-store"])
     language: str = Field(description="ISO 639-1 code the banner was shown in", examples=["pl"])
     revision: int = Field(description="Banner revision (agreement version id)", examples=[12])
     version_number: int = Field(description="Version number of the banner definition", examples=[1])

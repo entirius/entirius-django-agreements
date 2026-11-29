@@ -12,7 +12,7 @@ from django_agreements.enums import LegalBasis
 class ClauseSetListQuery(BaseModel):
     model_config = ConfigDict(extra="ignore")
 
-    channel_idx: str | None = Field(None, description="Filter by channel idx", examples=["default-europe"])
+    channel_idx: str | None = Field(None, description="Filter by channel idx", examples=["example-store"])
     legal_basis: LegalBasis | None = Field(None, description="Filter by legal basis", examples=["consent"])
     language: str | None = Field(
         None, description="Filter by language (ISO 639-1)", examples=["pl"], pattern=r"^[a-zA-Z]{2}$"
